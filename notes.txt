@@ -1,3 +1,8 @@
+cd C:\GitHub\letstrygg\
+node sync/sync.js
+node sync/add.js PLXfdLOBquoYM loopler 1
+
+
 local jekyll
 _config.yml exclude game
 cd C:\GitHub\letstrygg
